@@ -1,15 +1,15 @@
-**Exploratory Data Analysis (EDA) and Feature Engineering**
-**Project Overview**
+## **Exploratory Data Analysis (EDA) and Feature Engineering** ##
+## **Project Overview**
 
 This project focuses on performing Exploratory Data Analysis (EDA) and Feature Engineering on the Google Play Store dataset. The objective is to understand the data, identify data quality issues, discover meaningful patterns, and create useful features.
 
-**Dataset Description
+## **Dataset Description
 **
 The dataset contains information about Google Play Store applications, including app names, categories, ratings, reviews, size, installs, type, price, content rating, and genres.
 
-**Dataset Source**: Google Play Store Dataset
+## **Dataset Source**: Google Play Store Dataset
 
-**Objectives**
+## **Objectives**
 Understand and inspect the dataset.
 Identify and handle missing values and duplicates.
 Perform data cleaning and preprocessing.
@@ -18,7 +18,7 @@ Create meaningful visualizations.
 Engineer at least 10 useful features.
 Extract insights and summarize findings.
 
-**Tools and Technologies**
+## **Tools and Technologies**
 Python
 Pandas
 NumPy
@@ -26,24 +26,24 @@ Matplotlib
 Seaborn
 Jupyter Notebook
 
-**Project Tasks**
+## **Project Tasks**
 Dataset Selection and Understanding
 Data Quality Assessment and Cleaning
 Exploratory Data Analysis
 Feature Engineering
 Final Analysis and Documentation
 
-**Key Findings**
+## **Key Findings**
 The dataset contains applications from multiple categories.
 Free applications are more common than paid applications.
 App ratings, reviews, and installations help understand user engagement.
 Data cleaning improved the consistency and quality of the dataset.
 Feature engineering provided additional useful information for analysis.
 
-**Conclusion**
+## **Conclusion**
 This project provided practical experience in data cleaning, exploratory analysis, visualization, and feature engineering. The analysis helped identify patterns in Google Play Store applications and transform raw data into meaningful information.
 
-**Repository Contents**
+## **Repository Contents**
 EDA_Feature_Engineering.ipynb – Complete analysis and Python code.
 googleplaystore.csv – Original dataset.
 cleaned_googleplaystore.csv – Cleaned and feature-engineered dataset.
