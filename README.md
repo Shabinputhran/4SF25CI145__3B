@@ -3,8 +3,8 @@
 
 This project focuses on performing Exploratory Data Analysis (EDA) and Feature Engineering on the Google Play Store dataset. The objective is to understand the data, identify data quality issues, discover meaningful patterns, and create useful features.
 
-## **Dataset Description
-**
+## **Dataset Description**
+
 The dataset contains information about Google Play Store applications, including app names, categories, ratings, reviews, size, installs, type, price, content rating, and genres.
 
 ## **Dataset Source**: Google Play Store Dataset
